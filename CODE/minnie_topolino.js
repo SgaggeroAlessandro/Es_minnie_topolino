@@ -16,7 +16,7 @@ let s = 0;
 for(let i = 0; i<v.length;i++){
     s = s + v[i];
 }
-document.getElementById('somma').innerHTML = s;
+document.getElementById('somma').innerHTML = "Somma:" + " " + s;
 }
 function media(){
     let s = 0;
@@ -24,5 +24,5 @@ function media(){
         s += v[i];
     }
     let m = s / v.length;  
-    document.getElementById('media').innerHTML = m.toFixed(2);
+    document.getElementById('media').innerHTML = "Media:" + "  " + m.toFixed(2);
 }
